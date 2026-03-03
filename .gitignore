@@ -8,6 +8,7 @@ __pycache__/
 
 # Distribution / packaging
 .Python
+src/aurarouter_vulkan/bin/
 build/
 develop-eggs/
 dist/
